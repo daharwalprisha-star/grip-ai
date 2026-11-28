@@ -32,7 +32,7 @@ the website doesn't exist yet. That's OK!
 ## Project details
 The shared skills read this section, so keep it up to date.
 
-- **Repo:** `wizkidzai/grip-ai`
+- **Repo:** `daharwalprisha-star/grip-ai`
 - **Live site:** https://wizkidzai.github.io/grip-ai/ (empty until the first feature is built and
   merged)
 - **Extra tools:** Node.js 22.12 or newer, which comes with npm (`node --version`). Windows:
